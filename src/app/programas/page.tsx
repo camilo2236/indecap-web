@@ -87,7 +87,7 @@ export default function ProgramasPage() {
             </h1>
             <div className="flex gap-8 pb-1">
               {[
-                { num: "17", label: "Programas" },
+                { num: "16", label: "Programas" },
                 { num: "35.000+", label: "Egresados" },
                 { num: "3", label: "Sedes" },
               ].map((s) => (

@@ -18,7 +18,9 @@ type Estado = "idle" | "loading" | "success" | "error";
 // Días en que no se agendan visitas (festivos de Colombia).
 // Si la sede cierra algún día adicional (vacaciones de diciembre, por ejemplo), agréguelo aquí.
 const NO_HABILES = new Set([
-  "2026-11-16", "2026-12-08", "2026-12-25",
+  "2026-11-16", "2026-12-08",
+  // Cierre de fin de año
+  "2026-12-24", "2026-12-25", "2026-12-26",
   "2027-01-01", "2027-01-11", "2027-03-22", "2027-03-25", "2027-03-26",
 ]);
 

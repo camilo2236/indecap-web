@@ -80,7 +80,7 @@ export default function AdmisionPage() {
           <div className="w-16 h-16 rounded-full bg-green-100 flex items-center justify-center mx-auto mb-5">
             <CheckCircle className="w-9 h-9 text-green-600" />
           </div>
-          <h2 className="text-2xl font-black text-[#080F14] mb-3" style={{ fontFamily: "Newsreader, serif" }}>
+          <h2 className="text-2xl font-black text-[#080F14] mb-3" style={{ fontFamily: "var(--font-playfair), serif" }}>
             ¡Listo, te contactamos hoy!
           </h2>
           <p className="text-[#6B7280] text-sm leading-relaxed mb-6">
@@ -117,7 +117,7 @@ export default function AdmisionPage() {
             <span className="w-1.5 h-1.5 rounded-full bg-[#f5bd65] animate-pulse"></span>
             Inscripciones abiertas 2027
           </div>
-          <h1 className="text-3xl font-black text-white mb-3 leading-tight" style={{ fontFamily: "Newsreader, serif", letterSpacing: "-0.02em" }}>
+          <h1 className="text-3xl font-black text-white mb-3 leading-tight" style={{ fontFamily: "var(--font-playfair), serif", letterSpacing: "-0.02em" }}>
             Solicita información<br /><em>gratis y sin compromiso</em>
           </h1>
           <p className="text-white/60 text-sm leading-relaxed">
@@ -270,22 +270,22 @@ export default function AdmisionPage() {
         {/* Trust badges */}
         <div className="flex items-center justify-center gap-6 mt-8 flex-wrap">
           <div className="text-center">
-            <p className="text-xl font-black text-white" style={{ fontFamily: "Newsreader, serif" }}>40</p>
+            <p className="text-xl font-black text-white" style={{ fontFamily: "var(--font-playfair), serif" }}>38+</p>
             <p className="text-xs text-white/40">Años</p>
           </div>
           <div className="w-px h-8 bg-white/10"></div>
           <div className="text-center">
-            <p className="text-xl font-black text-white" style={{ fontFamily: "Newsreader, serif" }}>35.000+</p>
+            <p className="text-xl font-black text-white" style={{ fontFamily: "var(--font-playfair), serif" }}>35.000+</p>
             <p className="text-xs text-white/40">Egresados</p>
           </div>
           <div className="w-px h-8 bg-white/10"></div>
           <div className="text-center">
-            <p className="text-xl font-black text-white" style={{ fontFamily: "Newsreader, serif" }}>71.4%</p>
-            <p className="text-xs text-white/40">Empleados</p>
+            <p className="text-xl font-black text-white" style={{ fontFamily: "var(--font-playfair), serif" }}>16</p>
+            <p className="text-xs text-white/40">Programas</p>
           </div>
           <div className="w-px h-8 bg-white/10"></div>
           <div className="text-center">
-            <p className="text-xl font-black text-white" style={{ fontFamily: "Newsreader, serif" }}>3</p>
+            <p className="text-xl font-black text-white" style={{ fontFamily: "var(--font-playfair), serif" }}>3</p>
             <p className="text-xs text-white/40">Sedes</p>
           </div>
         </div>
