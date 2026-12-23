@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useRef } from "react";
 import Image from "next/image";
-import { Menu, MessageCircle, ChevronLeft, ChevronDown, X, ArrowUpRight } from "lucide-react";
+import { Menu, MessageCircle, ChevronLeft, ChevronDown, X, ArrowUpRight, CalendarDays } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { buttonVariants } from "@/components/ui/button";
 import {
@@ -70,7 +70,6 @@ const sedes = [
 ];
 
 const navLinks = [
-  { label: "Agenda tu visita", href: "/agenda-tu-visita" },
   { label: "Contacto",       href: "/contacto" },
   { label: "Pagos",          href: "/pagos" },
   { label: "Registrar pago", href: "/comprobantes" },
@@ -123,7 +122,7 @@ export function Header() {
       className={`fixed top-0 left-0 right-0 z-[200] border-b border-[#312783]/10 backdrop-blur-[14px] transition-shadow duration-300 ${
         scrolled ? "shadow-[0_4px_24px_rgba(8,15,20,0.08)]" : ""
       }`}
-      style={{ background: "rgba(243,248,250,0.95)" }}
+      style={{ background: "rgba(251,250,246,0.95)" }}
     >
       <div className="container mx-auto flex h-20 items-center justify-between px-6 lg:px-12">
 
@@ -138,8 +137,9 @@ export function Header() {
           <a href="/" className="flex items-center gap-2">
             <Image src="/images/logo.png" alt="INDECAP" width={160} height={56} className="h-14 w-auto" style={{ width: "auto" }} priority />
           </a>
-          <a href="/login" className="hidden sm:flex items-center gap-1.5 rounded-full border border-[#1a086e]/20 bg-[#1a086e]/5 px-3 py-1.5 text-xs font-black text-[#1a086e] transition-all hover:bg-[#1a086e] hover:text-white">
-            INDECAP Virtual
+          <a href="/agenda-tu-visita" className="hidden sm:flex items-center gap-1.5 rounded-full border border-[#1a086e]/20 bg-[#1a086e]/5 px-3 py-1.5 text-xs font-black text-[#1a086e] transition-all hover:bg-[#1a086e] hover:text-white">
+            <CalendarDays className="h-3.5 w-3.5" aria-hidden="true" />
+            Agenda tu visita
           </a>
         </div>
 
@@ -232,16 +232,16 @@ export function Header() {
         <Sheet open={open} onOpenChange={setOpen}>
           <SheetTrigger className="lg:hidden" render={<Button variant="ghost" size="icon" />}>
             <Menu className="h-5 w-5" />
-            <span className="sr-only">Men├║</span>
+            <span className="sr-only">Menú</span>
           </SheetTrigger>
 
-          {/* PANEL M├ôVIL – fondo azul INDECAP */}
+          {/* PANEL MÓVIL – fondo azul INDECAP */}
           <SheetContent
             side="right"
             className="w-full sm:w-[380px] p-0 border-0"
             style={{ background: "#0f0c2e" }}
           >
-            <SheetTitle className="sr-only">Men├║ de navegación</SheetTitle>
+            <SheetTitle className="sr-only">Menú de navegación</SheetTitle>
 
             {/* Header del panel */}
             <div className="flex items-center justify-between px-6 py-5 border-b border-white/10">
@@ -266,8 +266,9 @@ export function Header() {
 
               {/* CTA principal */}
               <div className="px-6 py-5 border-b border-white/8">
-                <a href="/login" onClick={() => setOpen(false)} className="flex items-center justify-center gap-2 w-full py-3.5 rounded-2xl font-black text-sm text-white border border-white/20 hover:bg-white/10 transition-all" style={{ background: "rgba(26,8,110,0.6)" }}>
-                  INDECAP Virtual — Entrar a mi plataforma
+                <a href="/agenda-tu-visita" onClick={() => setOpen(false)} className="flex items-center justify-center gap-2 w-full py-3.5 mb-2 rounded-2xl font-black text-sm text-white border border-white/20 hover:bg-white/10 transition-all" style={{ background: "rgba(26,8,110,0.6)" }}>
+                  <CalendarDays size={16} aria-hidden="true" />
+                  Agenda tu visita a la sede
                 </a>
                 <a href="/admision" onClick={() => setOpen(false)} className="flex items-center justify-center gap-2 w-full py-4 rounded-2xl font-black text-sm text-[#1a086e] transition-all hover:opacity-90" style={{ backgroundColor: "#ffb21d" }}>
                   <MessageCircle size={16} />
@@ -392,7 +393,7 @@ export function Header() {
                   ))}
                 </div>
 
-                {/* Footer del men├║ */}
+                {/* Footer del menú */}
                 <div className="mt-8 pt-6 border-t border-white/10">
                   <p className="text-xs text-white/25 text-center">
                     Corporación Educativa INDECAP<br />

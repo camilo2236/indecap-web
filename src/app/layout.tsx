@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Newsreader, Inter } from "next/font/google";
+import { EB_Garamond, Public_Sans } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
@@ -11,17 +11,22 @@ import GeoSchema from "@/components/geo/GeoSchema";
 import { Tracking } from "@/components/tracking/Tracking";
 import { Pixels } from "@/components/tracking/Pixels";
 
-const newsreader = Newsreader({
+// Identidad 2027: títulos en EB Garamond (serif clásica, de tradición académica)
+// y textos en Public Sans (sans institucional, muy legible en celular).
+// Se conservan los nombres de variable (--font-playfair y --font-dm-sans) porque
+// todo el sitio ya los usa; así el cambio se hace solo en este archivo.
+const titulos = EB_Garamond({
   variable: "--font-playfair",
   subsets: ["latin"],
-  weight: ["400", "700", "800"],
   style: ["normal", "italic"],
+  display: "swap",
 });
 
-const inter = Inter({
+const textos = Public_Sans({
   variable: "--font-dm-sans",
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
+  style: ["normal", "italic"],
+  display: "swap",
 });
 
 const BASE_URL = "https://indecap.edu.co";
@@ -88,7 +93,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           />
         </noscript>
       </head>
-      <body className={`${newsreader.variable} ${inter.variable} antialiased`}>
+      <body className={`${titulos.variable} ${textos.variable} antialiased`}>
         <Header />
         {children}
         <Footer />
